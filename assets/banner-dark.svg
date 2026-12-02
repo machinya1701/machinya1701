@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-label="Larona Machinya">
+  <title>Larona Machinya, Full-Stack Software Developer | Business Systems &amp; Process Automation</title>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .fade { opacity: 0; animation: fade 0.9s ease forwards; }
+    .d1 { animation-delay: 0.25s; } .d2 { animation-delay: 0.5s; }
+    .pulse { animation: pulse 3.2s ease-in-out infinite; }
+    @keyframes fade { to { opacity: 1; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.75; } }
+    @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } .pulse { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="999" height="219" rx="16" fill="#0d1b36" stroke="#24406f"/>
+  <rect x="48" y="44" width="56" height="5" rx="2.5" fill="#d4af37"/>
+  <g class="pulse" stroke="#24406f" stroke-width="1.5">
+    <line x1="760" y1="60" x2="840" y2="40"/>
+    <line x1="840" y1="40" x2="900" y2="96"/>
+    <line x1="900" y1="96" x2="820" y2="130"/>
+    <line x1="820" y1="130" x2="760" y2="60"/>
+    <line x1="900" y1="96" x2="930" y2="170"/>
+    <line x1="820" y1="130" x2="720" y2="150"/>
+    <line x1="900" y1="96" x2="980" y2="70"/>
+    <line x1="930" y1="170" x2="870" y2="190"/>
+    <line x1="820" y1="130" x2="870" y2="190"/>
+  </g>
+  <g class="pulse">
+    <circle cx="760" cy="60" r="6" fill="#d4af37"/>
+    <circle cx="840" cy="40" r="4" fill="#10b981"/>
+    <circle cx="900" cy="96" r="4" fill="#d4af37"/>
+    <circle cx="820" cy="130" r="6" fill="#10b981"/>
+    <circle cx="930" cy="170" r="4" fill="#d4af37"/>
+    <circle cx="720" cy="150" r="4" fill="#10b981"/>
+    <circle cx="980" cy="70" r="6" fill="#d4af37"/>
+    <circle cx="870" cy="190" r="4" fill="#10b981"/>
+  </g>
+  <text x="48" y="104" font-size="44" font-weight="700" fill="#d4af37" class="fade">Larona Machinya</text>
+  <text x="48" y="142" font-size="20" fill="#e5e7eb" class="fade d1">Full-Stack Software Developer | Business Systems &amp; Process Automation</text>
+  <text x="48" y="178" font-size="15" fill="#9ca3af" class="fade d2">Gaborone, Botswana  ·  Requirements to production: design, build, test, deploy, document</text>
+</svg>

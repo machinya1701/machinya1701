@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-label="GitHub activity">
+  <title>GitHub activity</title>
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .title { font-size: 17px; font-weight: 700; fill: #163165; }
+    .label { font-size: 13px; fill: #57606a; }
+    .value { font-size: 14px; font-weight: 700; fill: #1f2937; }
+    .big { font-size: 26px; font-weight: 700; fill: #1f2937; }
+    .foot { font-size: 10.5px; fill: #57606a; }
+    .fade { opacity: 0; animation: fade 0.8s ease forwards; }
+    @keyframes fade { to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .fade { animation: none; opacity: 1; } }
+  </style>
+  <rect x="0.5" y="0.5" width="479" height="199" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="24" y="34" class="title">GitHub activity</text>
+  <g class="fade" style="animation-delay:0.00s">
+    <circle cx="28" cy="63" r="3.5" fill="#047857"/>
+    <text x="38" y="68" class="label">Contributions</text>
+    <text x="224" y="68" class="value" text-anchor="end">2,235</text>
+  </g>
+  <g class="fade" style="animation-delay:0.08s">
+    <circle cx="28" cy="91" r="3.5" fill="#8a6d0b"/>
+    <text x="38" y="96" class="label">Active days</text>
+    <text x="224" y="96" class="value" text-anchor="end">168</text>
+  </g>
+  <g class="fade" style="animation-delay:0.16s">
+    <circle cx="28" cy="119" r="3.5" fill="#047857"/>
+    <text x="38" y="124" class="label">Pull requests opened</text>
+    <text x="224" y="124" class="value" text-anchor="end">609</text>
+  </g>
+  <g class="fade" style="animation-delay:0.24s">
+    <circle cx="28" cy="147" r="3.5" fill="#8a6d0b"/>
+    <text x="38" y="152" class="label">Pull requests merged</text>
+    <text x="224" y="152" class="value" text-anchor="end">594</text>
+  </g>
+  <g class="fade" style="animation-delay:0.32s">
+    <circle cx="260" cy="63" r="3.5" fill="#047857"/>
+    <text x="270" y="68" class="label">Merge rate</text>
+    <text x="456" y="68" class="value" text-anchor="end">97.5%</text>
+  </g>
+  <g class="fade" style="animation-delay:0.40s">
+    <circle cx="260" cy="91" r="3.5" fill="#8a6d0b"/>
+    <text x="270" y="96" class="label">Average PRs per month</text>
+    <text x="456" y="96" class="value" text-anchor="end">67.9</text>
+  </g>
+  <g class="fade" style="animation-delay:0.48s">
+    <circle cx="260" cy="119" r="3.5" fill="#047857"/>
+    <text x="270" y="124" class="label">Issues opened</text>
+    <text x="456" y="124" class="value" text-anchor="end">368</text>
+  </g>
+  <g class="fade" style="animation-delay:0.56s">
+    <circle cx="260" cy="147" r="3.5" fill="#8a6d0b"/>
+    <text x="270" y="152" class="label">Repositories</text>
+    <text x="456" y="152" class="value" text-anchor="end">22</text>
+  </g>
+  <text x="24" y="186" class="foot">Includes private work  ·  updated 2 Dec 2026</text>
+</svg>
