@@ -178,7 +178,7 @@
     <rect x="391" y="52" width="12" height="12" rx="2.5" fill="#e5e7eb"><title>2026-11-29: 0</title></rect>
     <rect x="391" y="67" width="12" height="12" rx="2.5" fill="#04785755"><title>2026-11-30: 2</title></rect>
     <rect x="391" y="82" width="12" height="12" rx="2.5" fill="#04785799"><title>2026-12-01: 10</title></rect>
-    <rect x="391" y="97" width="12" height="12" rx="2.5" fill="#047857cc"><title>2026-12-02: 14</title></rect>
+    <rect x="391" y="97" width="12" height="12" rx="2.5" fill="#047857cc"><title>2026-12-02: 16</title></rect>
     <rect x="391" y="112" width="12" height="12" rx="2.5" fill="#04785799"><title>2026-12-03: 10</title></rect>
     <rect x="391" y="127" width="12" height="12" rx="2.5" fill="#04785755"><title>2026-12-04: 3</title></rect>
     <rect x="391" y="142" width="12" height="12" rx="2.5" fill="#e5e7eb"><title>2026-12-05: 0</title></rect>
@@ -190,9 +190,9 @@
     <rect x="406" y="127" width="12" height="12" rx="2.5" fill="#04785755"><title>2026-12-11: 1</title></rect>
     <rect x="406" y="142" width="12" height="12" rx="2.5" fill="#e5e7eb"><title>2026-12-12: 0</title></rect>
     <rect x="421" y="52" width="12" height="12" rx="2.5" fill="#04785755"><title>2026-12-13: 1</title></rect>
-    <rect x="421" y="67" width="12" height="12" rx="2.5" fill="#e5e7eb"><title>2026-12-14: 0</title></rect>
+    <rect x="421" y="67" width="12" height="12" rx="2.5" fill="#04785755"><title>2026-12-14: 3</title></rect>
   </g>
-  <text x="24" y="166" class="label">125 active days in 26 weeks</text>
+  <text x="24" y="166" class="label">126 active days in 26 weeks</text>
   <text x="357" y="166" class="foot">Less</text>
     <rect x="387" y="157" width="10" height="10" rx="2" fill="#e5e7eb"/>
     <rect x="400" y="157" width="10" height="10" rx="2" fill="#04785755"/>

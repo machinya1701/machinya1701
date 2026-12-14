@@ -12,7 +12,7 @@ profile page because the repository name matches the username and the repository
 | --- | --- |
 | `stats-*.svg` | contributions, active days, pull requests opened and merged, merge rate, average PRs per month, issues, repositories |
 | `streak-*.svg` | total contributions, current streak, longest streak |
-| `languages-*.svg` | language share by bytes across owned, non-fork repositories |
+| `languages-*.svg` | language share across owned, non-fork repositories, each weighted by the square root of its size so no single repository dominates |
 | `heatmap-*.svg` | contribution heatmap for the last 26 weeks |
 | `banner-*.svg` | the header banner (text is set in `BANNER` at the top of the script) |
 

@@ -16,12 +16,12 @@
   <g class="fade" style="animation-delay:0.00s">
     <circle cx="28" cy="63" r="3.5" fill="#047857"/>
     <text x="38" y="68" class="label">Contributions</text>
-    <text x="224" y="68" class="value" text-anchor="end">2,316</text>
+    <text x="224" y="68" class="value" text-anchor="end">2,321</text>
   </g>
   <g class="fade" style="animation-delay:0.08s">
     <circle cx="28" cy="91" r="3.5" fill="#8a6d0b"/>
     <text x="38" y="96" class="label">Active days</text>
-    <text x="224" y="96" class="value" text-anchor="end">177</text>
+    <text x="224" y="96" class="value" text-anchor="end">178</text>
   </g>
   <g class="fade" style="animation-delay:0.16s">
     <circle cx="28" cy="119" r="3.5" fill="#047857"/>
@@ -51,7 +51,7 @@
   <g class="fade" style="animation-delay:0.56s">
     <circle cx="260" cy="147" r="3.5" fill="#8a6d0b"/>
     <text x="270" y="152" class="label">Repositories</text>
-    <text x="456" y="152" class="value" text-anchor="end">23</text>
+    <text x="456" y="152" class="value" text-anchor="end">24</text>
   </g>
   <text x="24" y="186" class="foot">Includes private work  ·  updated 14 Dec 2026</text>
 </svg>

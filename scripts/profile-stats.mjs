@@ -111,15 +111,26 @@ export function computeStreaks(days, today) {
   return { current, longest, total, activeDays, firstDay }
 }
 
-/** Language shares by bytes across repositories, top N plus "Other". */
-export function aggregateLanguages(repos, { top = 7, exclude = [] } = {}) {
+/**
+ * Language shares across repositories, top N plus "Other". Each repository's bytes are split by its
+ * own language shares, then weighted:
+ *   "balanced" (default): by the square root of the repository's size, so large codebases count
+ *     for more but one repository full of generated HTML or notebooks cannot drown out the rest;
+ *   "repo": every repository counts the same;
+ *   "bytes": raw bytes, the way GitHub's language bar works for a single repository.
+ */
+export function aggregateLanguages(repos, { top = 7, exclude = [], weight = "balanced" } = {}) {
+  const repoWeight = { balanced: Math.sqrt, repo: () => 1, bytes: (b) => b }[weight]
+  if (!repoWeight) throw new Error(`Unknown language weight "${weight}"`)
   const totals = new Map()
   for (const repo of repos) {
-    for (const edge of repo.languages?.edges ?? []) {
+    const edges = (repo.languages?.edges ?? []).filter((e) => !exclude.includes(e.node.name))
+    const repoBytes = edges.reduce((s, e) => s + e.size, 0)
+    if (!repoBytes) continue
+    for (const edge of edges) {
       const { name, color } = edge.node
-      if (exclude.includes(name)) continue
       const entry = totals.get(name) ?? { name, color: color ?? "#8b949e", size: 0 }
-      entry.size += edge.size
+      entry.size += (edge.size / repoBytes) * repoWeight(repoBytes)
       totals.set(name, entry)
     }
   }

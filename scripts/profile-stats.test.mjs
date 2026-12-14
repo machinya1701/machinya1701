@@ -81,13 +81,48 @@ test("future days are ignored", () => {
   assert.equal(s.total, 1)
 })
 
-test("languages aggregate by size with an Other bucket", () => {
-  const repo = (...edges) => ({ languages: { edges: edges.map(([name, size]) => ({ size, node: { name, color: "#000" } })) } })
-  const langs = aggregateLanguages([repo(["TypeScript", 600], ["CSS", 100]), repo(["TypeScript", 200], ["Python", 100])], { top: 2 })
-  assert.deepEqual(
-    langs.map((l) => [l.name, Number(l.share.toFixed(2))]),
-    [["TypeScript", 0.8], ["CSS", 0.1], ["Other", 0.1]],
+const langRepo = (...edges) => ({ languages: { edges: edges.map(([name, size]) => ({ size, node: { name, color: "#000" } })) } })
+const shares = (langs) => langs.map((l) => [l.name, Number(l.share.toFixed(2))])
+
+test("languages aggregate by bytes with an Other bucket", () => {
+  const langs = aggregateLanguages(
+    [langRepo(["TypeScript", 600], ["CSS", 100]), langRepo(["TypeScript", 200], ["Python", 100])],
+    { top: 2, weight: "bytes" },
   )
+  assert.deepEqual(shares(langs), [["TypeScript", 0.8], ["CSS", 0.1], ["Other", 0.1]])
+})
+
+test("repo weighting stops one huge repository dominating", () => {
+  const repos = [
+    langRepo(["TypeScript", 100]),
+    langRepo(["TypeScript", 100]),
+    langRepo(["TypeScript", 80], ["CSS", 20]),
+    langRepo(["HTML", 6000], ["Jupyter Notebook", 4000]),
+  ]
+  assert.deepEqual(shares(aggregateLanguages(repos, { weight: "repo" })), [
+    ["TypeScript", 0.7],
+    ["HTML", 0.15],
+    ["Jupyter Notebook", 0.1],
+    ["CSS", 0.05],
+  ])
+  assert.equal(aggregateLanguages(repos, { weight: "bytes" })[0].name, "HTML")
+})
+
+test("balanced weighting dampens repository size by its square root", () => {
+  const repos = [
+    langRepo(["TypeScript", 100]),
+    langRepo(["TypeScript", 100]),
+    langRepo(["TypeScript", 80], ["CSS", 20]),
+    langRepo(["HTML", 6000], ["Jupyter Notebook", 4000]),
+  ]
+  // weights 10, 10, 10 and 100: TypeScript 28, CSS 2, HTML 60, Jupyter Notebook 40, out of 130
+  assert.deepEqual(shares(aggregateLanguages(repos)), [
+    ["HTML", 0.46],
+    ["Jupyter Notebook", 0.31],
+    ["TypeScript", 0.22],
+    ["CSS", 0.02],
+  ])
+  assert.throws(() => aggregateLanguages(repos, { weight: "nope" }), /Unknown language weight/)
 })
 
 test("languages respect the exclude list and empty input", () => {
