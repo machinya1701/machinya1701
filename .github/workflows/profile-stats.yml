@@ -21,6 +21,8 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      HAS_STATS_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v7
 
@@ -31,13 +33,20 @@ jobs:
       - name: Test the generator
         run: node --test "scripts/*.test.mjs"
 
+      # Without PROFILE_STATS_TOKEN the API only sees public activity, which would replace the
+      # committed cards (private work included) with much smaller numbers. Keep them instead.
+      - name: Keep committed cards when the token is missing
+        if: env.HAS_STATS_TOKEN != 'true'
+        run: echo "::warning::PROFILE_STATS_TOKEN is not set, so the committed cards were kept. See SETUP.md."
+
       - name: Generate cards
+        if: env.HAS_STATS_TOKEN == 'true'
         env:
-          # PROFILE_STATS_TOKEN includes private work. Without it the cards fall back to public activity.
-          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_STATS_TOKEN }}
         run: node scripts/profile-stats.mjs --user "${{ github.repository_owner }}"
 
       - name: Commit refreshed cards
+        if: env.HAS_STATS_TOKEN == 'true'
         run: |
           if git diff --quiet -- assets README.md; then
             echo "Cards unchanged."

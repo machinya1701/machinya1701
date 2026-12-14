@@ -25,7 +25,10 @@ commits them when they change.
 
 ## Including private work
 
-The default Actions token only sees public activity. To include private repositories:
+The default Actions token only sees public activity, so the workflow does not use it: until the
+token below exists, the daily run tests the generator and keeps the committed cards (generated
+locally with private work included) rather than replacing them with public-only numbers. The
+footer date on each card shows when it was last refreshed. To turn on daily refreshes:
 
 1. Create a **fine-grained personal access token** (Settings, Developer settings, Personal access
    tokens, Fine-grained tokens):
