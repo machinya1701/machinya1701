@@ -20,8 +20,8 @@ It also refreshes the achievements block in `README.md` between the `ACHIEVEMENT
 profile view counter comes from komarev.com and the tech icons from skillicons.dev; everything else is
 generated here, so no third-party stats service can take the profile down.
 
-The workflow `.github/workflows/profile-stats.yml` runs the tests, regenerates the cards daily and
-commits them when they change.
+The workflow `.github/workflows/profile-stats.yml` runs the tests and, once the token below is set,
+regenerates the cards daily and commits them when they change.
 
 ## Including private work
 
