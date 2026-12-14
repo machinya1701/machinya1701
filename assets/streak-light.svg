@@ -16,7 +16,7 @@
   <line x1="160" y1="52" x2="160" y2="166" stroke="#d0d7de"/>
   <line x1="320" y1="52" x2="320" y2="166" stroke="#d0d7de"/>
   <g class="fade">
-    <text x="80" y="104" class="big" text-anchor="middle">2,321</text>
+    <text x="80" y="104" class="big" text-anchor="middle">2,325</text>
     <text x="80" y="130" class="label" text-anchor="middle">Total contributions</text>
     <text x="80" y="150" class="foot" text-anchor="middle">4 Mar 2026 - Present</text>
   </g>

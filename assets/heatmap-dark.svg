@@ -190,7 +190,7 @@
     <rect x="406" y="127" width="12" height="12" rx="2.5" fill="#10b98155"><title>2026-12-11: 1</title></rect>
     <rect x="406" y="142" width="12" height="12" rx="2.5" fill="#1e3358"><title>2026-12-12: 0</title></rect>
     <rect x="421" y="52" width="12" height="12" rx="2.5" fill="#10b98155"><title>2026-12-13: 1</title></rect>
-    <rect x="421" y="67" width="12" height="12" rx="2.5" fill="#10b98155"><title>2026-12-14: 3</title></rect>
+    <rect x="421" y="67" width="12" height="12" rx="2.5" fill="#10b98199"><title>2026-12-14: 7</title></rect>
   </g>
   <text x="24" y="166" class="label">126 active days in 26 weeks</text>
   <text x="357" y="166" class="foot">Less</text>
