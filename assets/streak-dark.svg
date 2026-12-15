@@ -16,7 +16,7 @@
   <line x1="160" y1="52" x2="160" y2="166" stroke="#24406f"/>
   <line x1="320" y1="52" x2="320" y2="166" stroke="#24406f"/>
   <g class="fade">
-    <text x="80" y="104" class="big" text-anchor="middle">2,325</text>
+    <text x="80" y="104" class="big" text-anchor="middle">2,384</text>
     <text x="80" y="130" class="label" text-anchor="middle">Total contributions</text>
     <text x="80" y="150" class="foot" text-anchor="middle">4 Mar 2026 - Present</text>
   </g>
@@ -24,7 +24,7 @@
     <circle cx="240" cy="94" r="38" fill="none" stroke="#1e3358" stroke-width="6"/>
     <circle cx="240" cy="94" r="38" fill="none" stroke="#10b981" stroke-width="6" stroke-linecap="round"
       stroke-dasharray="238.8" stroke-dashoffset="0" transform="rotate(-90 240 94)"/>
-    <text x="240" y="103" class="big" text-anchor="middle">2</text>
+    <text x="240" y="103" class="big" text-anchor="middle">3</text>
     <text x="240" y="150" class="value" text-anchor="middle" style="fill:#d4af37">Current streak</text>
     <text x="240" y="168" class="foot" text-anchor="middle">13 Dec 2026 - Present</text>
   </g>
@@ -33,5 +33,5 @@
     <text x="400" y="130" class="label" text-anchor="middle">Longest streak (days)</text>
     <text x="400" y="150" class="foot" text-anchor="middle">31 Aug 2026 - 11 Sept 2026</text>
   </g>
-  <text x="24" y="186" class="foot">Includes private work  ·  updated 14 Dec 2026</text>
+  <text x="24" y="186" class="foot">Includes private work  ·  updated 15 Dec 2026</text>
 </svg>
