@@ -15,39 +15,39 @@
   <text x="24" y="34" class="title">Most used languages</text>
   <clipPath id="bar"><rect x="24" y="50" width="432" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="50" width="236.06" height="10" fill="#3178c6"/>
-    <rect x="260.06" y="50" width="115.33" height="10" fill="#e34c26"/>
-    <rect x="375.39" y="50" width="21.92" height="10" fill="#f1e05a"/>
-    <rect x="397.31" y="50" width="18.41" height="10" fill="#DA5B0B"/>
-    <rect x="415.72" y="50" width="13.72" height="10" fill="#663399"/>
-    <rect x="429.44" y="50" width="6.51" height="10" fill="#c6538c"/>
-    <rect x="435.94" y="50" width="5.10" height="10" fill="#336790"/>
-    <rect x="441.05" y="50" width="14.95" height="10" fill="#8b949e"/>
+    <rect x="24.00" y="50" width="233.81" height="10" fill="#3178c6"/>
+    <rect x="257.81" y="50" width="114.19" height="10" fill="#e34c26"/>
+    <rect x="372.00" y="50" width="25.90" height="10" fill="#f1e05a"/>
+    <rect x="397.90" y="50" width="18.23" height="10" fill="#DA5B0B"/>
+    <rect x="416.12" y="50" width="13.58" height="10" fill="#663399"/>
+    <rect x="429.70" y="50" width="6.44" height="10" fill="#c6538c"/>
+    <rect x="436.14" y="50" width="5.05" height="10" fill="#336790"/>
+    <rect x="441.19" y="50" width="14.81" height="10" fill="#8b949e"/>
   </g>
   <g class="fade" style="animation-delay:0.00s">
     <circle cx="29" cy="88" r="5" fill="#3178c6"/>
     <text x="40" y="92" class="label" style="fill:#1f2937">TypeScript</text>
-    <text x="224" y="92" class="label" text-anchor="end">54.6%</text>
+    <text x="224" y="92" class="label" text-anchor="end">54.1%</text>
   </g>
   <g class="fade" style="animation-delay:0.06s">
     <circle cx="261" cy="88" r="5" fill="#e34c26"/>
     <text x="272" y="92" class="label" style="fill:#1f2937">HTML</text>
-    <text x="456" y="92" class="label" text-anchor="end">26.7%</text>
+    <text x="456" y="92" class="label" text-anchor="end">26.4%</text>
   </g>
   <g class="fade" style="animation-delay:0.12s">
     <circle cx="29" cy="110" r="5" fill="#f1e05a"/>
     <text x="40" y="114" class="label" style="fill:#1f2937">JavaScript</text>
-    <text x="224" y="114" class="label" text-anchor="end">5.1%</text>
+    <text x="224" y="114" class="label" text-anchor="end">6.0%</text>
   </g>
   <g class="fade" style="animation-delay:0.18s">
     <circle cx="261" cy="110" r="5" fill="#DA5B0B"/>
     <text x="272" y="114" class="label" style="fill:#1f2937">Jupyter Notebook</text>
-    <text x="456" y="114" class="label" text-anchor="end">4.3%</text>
+    <text x="456" y="114" class="label" text-anchor="end">4.2%</text>
   </g>
   <g class="fade" style="animation-delay:0.24s">
     <circle cx="29" cy="132" r="5" fill="#663399"/>
     <text x="40" y="136" class="label" style="fill:#1f2937">CSS</text>
-    <text x="224" y="136" class="label" text-anchor="end">3.2%</text>
+    <text x="224" y="136" class="label" text-anchor="end">3.1%</text>
   </g>
   <g class="fade" style="animation-delay:0.30s">
     <circle cx="261" cy="132" r="5" fill="#c6538c"/>
@@ -62,7 +62,7 @@
   <g class="fade" style="animation-delay:0.42s">
     <circle cx="261" cy="154" r="5" fill="#8b949e"/>
     <text x="272" y="158" class="label" style="fill:#1f2937">Other</text>
-    <text x="456" y="158" class="label" text-anchor="end">3.5%</text>
+    <text x="456" y="158" class="label" text-anchor="end">3.4%</text>
   </g>
-  <text x="24" y="186" class="foot">Includes private work  ·  updated 15 Dec 2026</text>
+  <text x="24" y="186" class="foot">Includes private work  ·  updated 16 Dec 2026</text>
 </svg>
