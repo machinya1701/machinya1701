@@ -192,9 +192,10 @@
     <rect x="421" y="52" width="12" height="12" rx="2.5" fill="#10b98155"><title>2026-12-13: 1</title></rect>
     <rect x="421" y="67" width="12" height="12" rx="2.5" fill="#10b981"><title>2026-12-14: 57</title></rect>
     <rect x="421" y="82" width="12" height="12" rx="2.5" fill="#10b98199"><title>2026-12-15: 10</title></rect>
-    <rect x="421" y="97" width="12" height="12" rx="2.5" fill="#10b98199"><title>2026-12-16: 7</title></rect>
+    <rect x="421" y="97" width="12" height="12" rx="2.5" fill="#10b981"><title>2026-12-16: 27</title></rect>
+    <rect x="421" y="112" width="12" height="12" rx="2.5" fill="#10b98155"><title>2026-12-17: 1</title></rect>
   </g>
-  <text x="24" y="166" class="label">128 active days in 26 weeks</text>
+  <text x="24" y="166" class="label">129 active days in 26 weeks</text>
   <text x="357" y="166" class="foot">Less</text>
     <rect x="387" y="157" width="10" height="10" rx="2" fill="#1e3358"/>
     <rect x="400" y="157" width="10" height="10" rx="2" fill="#10b98155"/>
@@ -202,5 +203,5 @@
     <rect x="426" y="157" width="10" height="10" rx="2" fill="#10b981cc"/>
     <rect x="439" y="157" width="10" height="10" rx="2" fill="#10b981"/>
   <text x="454" y="166" class="foot">More</text>
-  <text x="24" y="186" class="foot">Includes private work  ·  updated 16 Dec 2026</text>
+  <text x="24" y="186" class="foot">Includes private work  ·  updated 17 Dec 2026</text>
 </svg>

@@ -15,29 +15,29 @@
   <text x="24" y="34" class="title">Most used languages</text>
   <clipPath id="bar"><rect x="24" y="50" width="432" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="50" width="233.81" height="10" fill="#3178c6"/>
-    <rect x="257.81" y="50" width="114.19" height="10" fill="#e34c26"/>
-    <rect x="372.00" y="50" width="25.90" height="10" fill="#f1e05a"/>
-    <rect x="397.90" y="50" width="18.23" height="10" fill="#DA5B0B"/>
-    <rect x="416.12" y="50" width="13.58" height="10" fill="#663399"/>
-    <rect x="429.70" y="50" width="6.44" height="10" fill="#c6538c"/>
-    <rect x="436.14" y="50" width="5.05" height="10" fill="#336790"/>
-    <rect x="441.19" y="50" width="14.81" height="10" fill="#8b949e"/>
+    <rect x="24.00" y="50" width="234.75" height="10" fill="#3178c6"/>
+    <rect x="258.75" y="50" width="113.63" height="10" fill="#e34c26"/>
+    <rect x="372.38" y="50" width="25.62" height="10" fill="#f1e05a"/>
+    <rect x="398.01" y="50" width="18.14" height="10" fill="#DA5B0B"/>
+    <rect x="416.15" y="50" width="13.50" height="10" fill="#663399"/>
+    <rect x="429.65" y="50" width="6.33" height="10" fill="#c6538c"/>
+    <rect x="435.98" y="50" width="5.29" height="10" fill="#336790"/>
+    <rect x="441.27" y="50" width="14.73" height="10" fill="#8b949e"/>
   </g>
   <g class="fade" style="animation-delay:0.00s">
     <circle cx="29" cy="88" r="5" fill="#3178c6"/>
     <text x="40" y="92" class="label" style="fill:#e5e7eb">TypeScript</text>
-    <text x="224" y="92" class="label" text-anchor="end">54.1%</text>
+    <text x="224" y="92" class="label" text-anchor="end">54.3%</text>
   </g>
   <g class="fade" style="animation-delay:0.06s">
     <circle cx="261" cy="88" r="5" fill="#e34c26"/>
     <text x="272" y="92" class="label" style="fill:#e5e7eb">HTML</text>
-    <text x="456" y="92" class="label" text-anchor="end">26.4%</text>
+    <text x="456" y="92" class="label" text-anchor="end">26.3%</text>
   </g>
   <g class="fade" style="animation-delay:0.12s">
     <circle cx="29" cy="110" r="5" fill="#f1e05a"/>
     <text x="40" y="114" class="label" style="fill:#e5e7eb">JavaScript</text>
-    <text x="224" y="114" class="label" text-anchor="end">6.0%</text>
+    <text x="224" y="114" class="label" text-anchor="end">5.9%</text>
   </g>
   <g class="fade" style="animation-delay:0.18s">
     <circle cx="261" cy="110" r="5" fill="#DA5B0B"/>
@@ -64,5 +64,5 @@
     <text x="272" y="158" class="label" style="fill:#e5e7eb">Other</text>
     <text x="456" y="158" class="label" text-anchor="end">3.4%</text>
   </g>
-  <text x="24" y="186" class="foot">Includes private work  ·  updated 16 Dec 2026</text>
+  <text x="24" y="186" class="foot">Includes private work  ·  updated 17 Dec 2026</text>
 </svg>
