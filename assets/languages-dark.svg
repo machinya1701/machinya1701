@@ -15,14 +15,14 @@
   <text x="24" y="34" class="title">Most used languages</text>
   <clipPath id="bar"><rect x="24" y="50" width="432" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="50" width="234.86" height="10" fill="#3178c6"/>
-    <rect x="258.86" y="50" width="113.59" height="10" fill="#e34c26"/>
-    <rect x="372.45" y="50" width="25.59" height="10" fill="#f1e05a"/>
-    <rect x="398.04" y="50" width="18.13" height="10" fill="#DA5B0B"/>
-    <rect x="416.17" y="50" width="13.49" height="10" fill="#663399"/>
-    <rect x="429.66" y="50" width="6.33" height="10" fill="#c6538c"/>
-    <rect x="435.99" y="50" width="5.29" height="10" fill="#336790"/>
-    <rect x="441.27" y="50" width="14.73" height="10" fill="#8b949e"/>
+    <rect x="24.00" y="50" width="234.94" height="10" fill="#3178c6"/>
+    <rect x="258.94" y="50" width="113.55" height="10" fill="#e34c26"/>
+    <rect x="372.48" y="50" width="25.58" height="10" fill="#f1e05a"/>
+    <rect x="398.06" y="50" width="18.13" height="10" fill="#DA5B0B"/>
+    <rect x="416.19" y="50" width="13.48" height="10" fill="#663399"/>
+    <rect x="429.67" y="50" width="6.32" height="10" fill="#c6538c"/>
+    <rect x="435.99" y="50" width="5.28" height="10" fill="#336790"/>
+    <rect x="441.28" y="50" width="14.72" height="10" fill="#8b949e"/>
   </g>
   <g class="fade" style="animation-delay:0.00s">
     <circle cx="29" cy="88" r="5" fill="#3178c6"/>
@@ -64,5 +64,5 @@
     <text x="272" y="158" class="label" style="fill:#e5e7eb">Other</text>
     <text x="456" y="158" class="label" text-anchor="end">3.4%</text>
   </g>
-  <text x="24" y="186" class="foot">Includes private work  ·  updated 21 Dec 2026</text>
+  <text x="24" y="186" class="foot">Includes private work  ·  updated 22 Dec 2026</text>
 </svg>
