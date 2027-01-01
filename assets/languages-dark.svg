@@ -15,29 +15,29 @@
   <text x="24" y="34" class="title">Most used languages</text>
   <clipPath id="bar"><rect x="24" y="50" width="432" height="10" rx="5"/></clipPath>
   <g clip-path="url(#bar)">
-    <rect x="24.00" y="50" width="235.01" height="10" fill="#3178c6"/>
-    <rect x="259.01" y="50" width="113.46" height="10" fill="#e34c26"/>
-    <rect x="372.48" y="50" width="25.56" height="10" fill="#f1e05a"/>
-    <rect x="398.03" y="50" width="18.12" height="10" fill="#DA5B0B"/>
-    <rect x="416.15" y="50" width="13.47" height="10" fill="#663399"/>
-    <rect x="429.62" y="50" width="6.32" height="10" fill="#c6538c"/>
-    <rect x="435.94" y="50" width="5.35" height="10" fill="#336790"/>
-    <rect x="441.29" y="50" width="14.71" height="10" fill="#8b949e"/>
+    <rect x="24.00" y="50" width="236.92" height="10" fill="#3178c6"/>
+    <rect x="260.92" y="50" width="112.38" height="10" fill="#e34c26"/>
+    <rect x="373.30" y="50" width="25.27" height="10" fill="#f1e05a"/>
+    <rect x="398.56" y="50" width="17.94" height="10" fill="#DA5B0B"/>
+    <rect x="416.51" y="50" width="13.06" height="10" fill="#663399"/>
+    <rect x="429.57" y="50" width="6.72" height="10" fill="#336790"/>
+    <rect x="436.29" y="50" width="6.62" height="10" fill="#4F5D95"/>
+    <rect x="442.91" y="50" width="13.09" height="10" fill="#8b949e"/>
   </g>
   <g class="fade" style="animation-delay:0.00s">
     <circle cx="29" cy="88" r="5" fill="#3178c6"/>
     <text x="40" y="92" class="label" style="fill:#e5e7eb">TypeScript</text>
-    <text x="224" y="92" class="label" text-anchor="end">54.4%</text>
+    <text x="224" y="92" class="label" text-anchor="end">54.8%</text>
   </g>
   <g class="fade" style="animation-delay:0.06s">
     <circle cx="261" cy="88" r="5" fill="#e34c26"/>
     <text x="272" y="92" class="label" style="fill:#e5e7eb">HTML</text>
-    <text x="456" y="92" class="label" text-anchor="end">26.3%</text>
+    <text x="456" y="92" class="label" text-anchor="end">26.0%</text>
   </g>
   <g class="fade" style="animation-delay:0.12s">
     <circle cx="29" cy="110" r="5" fill="#f1e05a"/>
     <text x="40" y="114" class="label" style="fill:#e5e7eb">JavaScript</text>
-    <text x="224" y="114" class="label" text-anchor="end">5.9%</text>
+    <text x="224" y="114" class="label" text-anchor="end">5.8%</text>
   </g>
   <g class="fade" style="animation-delay:0.18s">
     <circle cx="261" cy="110" r="5" fill="#DA5B0B"/>
@@ -47,22 +47,22 @@
   <g class="fade" style="animation-delay:0.24s">
     <circle cx="29" cy="132" r="5" fill="#663399"/>
     <text x="40" y="136" class="label" style="fill:#e5e7eb">CSS</text>
-    <text x="224" y="136" class="label" text-anchor="end">3.1%</text>
+    <text x="224" y="136" class="label" text-anchor="end">3.0%</text>
   </g>
   <g class="fade" style="animation-delay:0.30s">
-    <circle cx="261" cy="132" r="5" fill="#c6538c"/>
-    <text x="272" y="136" class="label" style="fill:#e5e7eb">SCSS</text>
-    <text x="456" y="136" class="label" text-anchor="end">1.5%</text>
+    <circle cx="261" cy="132" r="5" fill="#336790"/>
+    <text x="272" y="136" class="label" style="fill:#e5e7eb">PLpgSQL</text>
+    <text x="456" y="136" class="label" text-anchor="end">1.6%</text>
   </g>
   <g class="fade" style="animation-delay:0.36s">
-    <circle cx="29" cy="154" r="5" fill="#336790"/>
-    <text x="40" y="158" class="label" style="fill:#e5e7eb">PLpgSQL</text>
-    <text x="224" y="158" class="label" text-anchor="end">1.2%</text>
+    <circle cx="29" cy="154" r="5" fill="#4F5D95"/>
+    <text x="40" y="158" class="label" style="fill:#e5e7eb">PHP</text>
+    <text x="224" y="158" class="label" text-anchor="end">1.5%</text>
   </g>
   <g class="fade" style="animation-delay:0.42s">
     <circle cx="261" cy="154" r="5" fill="#8b949e"/>
     <text x="272" y="158" class="label" style="fill:#e5e7eb">Other</text>
-    <text x="456" y="158" class="label" text-anchor="end">3.4%</text>
+    <text x="456" y="158" class="label" text-anchor="end">3.0%</text>
   </g>
-  <text x="24" y="186" class="foot">Includes private work  ·  updated 31 Dec 2026</text>
+  <text x="24" y="186" class="foot">Includes private work  ·  updated 1 Jan 2027</text>
 </svg>
